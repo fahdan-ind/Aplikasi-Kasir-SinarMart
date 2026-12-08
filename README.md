@@ -46,7 +46,7 @@ bukan password). Dengan begitu login tetap bisa dilakukan saat MySQL mati.
 
 1. Buka **NetBeans 21**.
 2. **File → Open Project**, pilih folder:
-   `...\SAS\PBTG\JAWABAN_REFERENSI_SINAR_MART`
+   `...\SAS\PBTG\SinarMartKasir`
 3. Project **SinarMartKasir** akan muncul di panel Projects.
 4. Tekan **F6** (Run Project). Main class sudah diatur ke
    `sinarmart.app.KasirApp`.
