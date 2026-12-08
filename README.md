@@ -539,15 +539,3 @@ koneksi `sinar_mart`, muat 16 barang, simpan transaksi, kirim ulang
 harga khusus, keputusan barang rusak, pembayaran utang pemasok, laporan
 dari view, dan tutup shift. Hasil: **semua lulus**, data uji dihapus
 kembali (pengujian memakai clone `sinar_mart_uji`).
-
----
-
-## 10. Catatan presentasi
-
-- Buka `Presentasi_SinarMart.html` di browser (F11 untuk layar penuh,
-  panah kiri/kanan untuk pindah slide).
-- Ikuti `PANDUAN_PRESENTASI.md` untuk urutan demo dan antisipasi pertanyaan.
-- `LKPD_JAWABAN.md`, `LKPD_JAWABAN_SINAR_MART.docx`, dan
-  `LKPD_JAWABAN_SINAR_MART.pdf` berisi jawaban lengkap;
-  screenshot tersedia di `dokumentasi/screenshot/`.
-
