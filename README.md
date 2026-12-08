@@ -1,13 +1,4 @@
-# Aplikasi Kasir Toko Sinar Mart — Jawaban Referensi SAS PBTG XI RPL
-
-Proyek contoh **lengkap dan dapat dijalankan** untuk soal SAS
-*Pemrograman Berbasis Teks dan Grafis* (Java Swing, OOP, GUI, offline queue).
-
-> Dibuat sebagai **bahan demo/presentasi guru**, bukan untuk diserahkan sebagai
-> pekerjaan siswa. Soal secara eksplisit melarang menyalin hasil AI sebagai
-> karya sendiri.
-
----
+# Aplikasi Kasir Toko Sinar Mart
 
 ## 1. Cara menjalankan
 
