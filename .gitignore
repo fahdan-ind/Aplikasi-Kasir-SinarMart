@@ -1,0 +1,11 @@
+# NetBeans Ant (bukan Maven)
+build/
+dist/
+nbproject/private/
+# Output build manual
+out/
+data/
+*.class
+sources.txt
+gui-err.txt
+gui-out.txt

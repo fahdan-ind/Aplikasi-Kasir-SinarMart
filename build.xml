@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="SinarMartKasir" default="default" basedir=".">
+    <description>Builds, tests, and runs the project SinarMartKasir.</description>
+    <import file="nbproject/build-impl.xml"/>
+
+    <!-- Target tambahan: jalankan 14 uji otomatis dari NetBeans (Run Target). -->
+    <target name="uji-otomatis" depends="compile"
+            description="Menjalankan 14 uji otomatis aplikasi kasir">
+        <java classname="sinarmart.test.UjiOtomatis" fork="true" failonerror="true" dir=".">
+            <classpath>
+                <pathelement location="${build.classes.dir}"/>
+            </classpath>
+            <jvmarg value="-Dfile.encoding=UTF-8"/>
+        </java>
+    </target>
+</project>
